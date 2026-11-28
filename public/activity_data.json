@@ -2962,6 +2962,21 @@
           "end": null
         }
       ]
+    },
+    "2026-11-28": {
+      "mouse_clicks": {
+        "left": 0,
+        "right": 0,
+        "middle": 0
+      },
+      "keyboard_presses": 0,
+      "mouse_movement_pixels": 0,
+      "sessions": [
+        {
+          "start": "2026-11-28T18:20:12.809085",
+          "end": null
+        }
+      ]
     }
   },
   "total_clicks": {
