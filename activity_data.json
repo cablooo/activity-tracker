@@ -1,821 +1,3354 @@
 {
   "daily_stats": {
-    "2026-01-08": {
+    "2026-03-30": {
       "mouse_clicks": {
-        "left": 2484,
-        "right": 471,
+        "left": 1363,
+        "right": 118,
         "middle": 12
       },
-      "keyboard_presses": 14816,
-      "mouse_movement_pixels": 4098029.8744423636,
+      "keyboard_presses": 8305,
+      "mouse_movement_pixels": 2243242.7433129433,
       "sessions": [
         {
-          "start": "2026-01-08T12:14:51.387569",
+          "start": "2026-03-30T08:45:45.731672",
+          "end": null
+        }
+      ]
+    },
+    "2026-03-31": {
+      "mouse_clicks": {
+        "left": 2406,
+        "right": 96,
+        "middle": 53
+      },
+      "keyboard_presses": 11119,
+      "mouse_movement_pixels": 3206540.9375922484,
+      "sessions": [
+        {
+          "start": "2026-03-31T04:57:09.709011",
+          "end": null
+        }
+      ]
+    },
+    "2026-04-01": {
+      "mouse_clicks": {
+        "left": 523,
+        "right": 94,
+        "middle": 42
+      },
+      "keyboard_presses": 10548,
+      "mouse_movement_pixels": 1760793.1044227532,
+      "sessions": [
+        {
+          "start": "2026-04-01T10:22:40.790031",
+          "end": null
+        }
+      ]
+    },
+    "2026-04-02": {
+      "mouse_clicks": {
+        "left": 191,
+        "right": 12,
+        "middle": 0
+      },
+      "keyboard_presses": 146,
+      "mouse_movement_pixels": 270922.85385321773,
+      "sessions": [
+        {
+          "start": "2026-04-02T12:07:48.342366",
+          "end": null
+        }
+      ]
+    },
+    "2026-04-04": {
+      "mouse_clicks": {
+        "left": 379,
+        "right": 22,
+        "middle": 2
+      },
+      "keyboard_presses": 168,
+      "mouse_movement_pixels": 436654.51412773045,
+      "sessions": [
+        {
+          "start": "2026-04-04T22:11:00.316705",
+          "end": null
+        }
+      ]
+    },
+    "2026-04-05": {
+      "mouse_clicks": {
+        "left": 254,
+        "right": 3,
+        "middle": 1
+      },
+      "keyboard_presses": 1085,
+      "mouse_movement_pixels": 297500.07662087574,
+      "sessions": [
+        {
+          "start": "2026-04-05T12:20:17.635790",
+          "end": null
+        }
+      ]
+    },
+    "2026-04-06": {
+      "mouse_clicks": {
+        "left": 1796,
+        "right": 219,
+        "middle": 22
+      },
+      "keyboard_presses": 11307,
+      "mouse_movement_pixels": 2917480.7934875665,
+      "sessions": [
+        {
+          "start": "2026-04-06T02:55:48.614791",
           "end": null
         },
         {
-          "start": "2026-01-08T12:30:18.810287",
+          "start": "2026-04-06T10:30:32.211945",
           "end": null
         }
       ]
     },
-    "2026-01-09": {
+    "2026-04-07": {
       "mouse_clicks": {
-        "left": 2009,
-        "right": 428,
-        "middle": 13
+        "left": 2349,
+        "right": 246,
+        "middle": 42
       },
-      "keyboard_presses": 18184,
-      "mouse_movement_pixels": 3262823.9562380724,
+      "keyboard_presses": 29912,
+      "mouse_movement_pixels": 5301000.801261874,
       "sessions": [
         {
-          "start": "2026-01-09T16:24:53.797496",
+          "start": "2026-04-07T10:32:48.458324",
           "end": null
         }
       ]
     },
-    "2026-01-10": {
+    "2026-04-09": {
       "mouse_clicks": {
-        "left": 579,
-        "right": 4,
-        "middle": 16
+        "left": 172,
+        "right": 7,
+        "middle": 0
       },
-      "keyboard_presses": 708,
-      "mouse_movement_pixels": 711042.0884354432,
+      "keyboard_presses": 415,
+      "mouse_movement_pixels": 270010.4645532531,
       "sessions": [
         {
-          "start": "2026-01-10T11:48:02.308451",
-          "end": null
-        },
-        {
-          "start": "2026-01-10T11:48:05.136907",
+          "start": "2026-04-09T17:07:11.751196",
           "end": null
         }
       ]
     },
-    "2026-01-11": {
+    "2026-04-11": {
       "mouse_clicks": {
-        "left": 2735,
-        "right": 111,
-        "middle": 51
+        "left": 188,
+        "right": 5,
+        "middle": 2
       },
-      "keyboard_presses": 7158,
-      "mouse_movement_pixels": 3428000.438652532,
+      "keyboard_presses": 393,
+      "mouse_movement_pixels": 358921.60893431545,
       "sessions": [
         {
-          "start": "2026-01-11T03:40:10.293584",
+          "start": "2026-04-11T19:47:03.397519",
           "end": null
         }
       ]
     },
-    "2026-01-12": {
+    "2026-04-12": {
       "mouse_clicks": {
-        "left": 717,
-        "right": 99,
+        "left": 312,
+        "right": 45,
+        "middle": 6
+      },
+      "keyboard_presses": 495,
+      "mouse_movement_pixels": 344000.1522261174,
+      "sessions": [
+        {
+          "start": "2026-04-12T11:54:34.179684",
+          "end": null
+        }
+      ]
+    },
+    "2026-04-13": {
+      "mouse_clicks": {
+        "left": 968,
+        "right": 25,
+        "middle": 14
+      },
+      "keyboard_presses": 1543,
+      "mouse_movement_pixels": 1331087.1180918973,
+      "sessions": [
+        {
+          "start": "2026-04-13T10:45:59.466845",
+          "end": null
+        }
+      ]
+    },
+    "2026-04-14": {
+      "mouse_clicks": {
+        "left": 256,
+        "right": 6,
+        "middle": 2
+      },
+      "keyboard_presses": 1077,
+      "mouse_movement_pixels": 367011.1661117366,
+      "sessions": [
+        {
+          "start": "2026-04-14T17:58:36.420607",
+          "end": null
+        }
+      ]
+    },
+    "2026-04-15": {
+      "mouse_clicks": {
+        "left": 615,
+        "right": 12,
+        "middle": 4
+      },
+      "keyboard_presses": 914,
+      "mouse_movement_pixels": 763667.289968228,
+      "sessions": [
+        {
+          "start": "2026-04-15T18:24:35.508965",
+          "end": null
+        }
+      ]
+    },
+    "2026-04-16": {
+      "mouse_clicks": {
+        "left": 231,
+        "right": 13,
+        "middle": 10
+      },
+      "keyboard_presses": 184,
+      "mouse_movement_pixels": 306389.1311976146,
+      "sessions": [
+        {
+          "start": "2026-04-16T15:18:35.636936",
+          "end": null
+        }
+      ]
+    },
+    "2026-04-19": {
+      "mouse_clicks": {
+        "left": 888,
+        "right": 45,
         "middle": 25
       },
-      "keyboard_presses": 6280,
-      "mouse_movement_pixels": 1311533.059595593,
+      "keyboard_presses": 535,
+      "mouse_movement_pixels": 1177000.586258729,
       "sessions": [
         {
-          "start": "2026-01-12T18:24:31.056154",
+          "start": "2026-04-19T03:06:57.620373",
+          "end": null
+        },
+        {
+          "start": "2026-04-19T18:17:00.675021",
           "end": null
         }
       ]
     },
-    "2026-01-13": {
+    "2026-04-20": {
       "mouse_clicks": {
-        "left": 1223,
+        "left": 501,
+        "right": 32,
+        "middle": 14
+      },
+      "keyboard_presses": 250,
+      "mouse_movement_pixels": 760521.0818258218,
+      "sessions": [
+        {
+          "start": "2026-04-20T17:41:53.799720",
+          "end": null
+        }
+      ]
+    },
+    "2026-04-22": {
+      "mouse_clicks": {
+        "left": 1836,
+        "right": 654,
+        "middle": 26
+      },
+      "keyboard_presses": 15072,
+      "mouse_movement_pixels": 1365365.3297288544,
+      "sessions": [
+        {
+          "start": "2026-04-22T01:25:29.384657",
+          "end": null
+        }
+      ]
+    },
+    "2026-04-23": {
+      "mouse_clicks": {
+        "left": 367,
+        "right": 11,
+        "middle": 2
+      },
+      "keyboard_presses": 857,
+      "mouse_movement_pixels": 484329.9929081545,
+      "sessions": [
+        {
+          "start": "2026-04-23T08:07:04.950981",
+          "end": null
+        }
+      ]
+    },
+    "2026-04-25": {
+      "mouse_clicks": {
+        "left": 531,
+        "right": 66,
+        "middle": 10
+      },
+      "keyboard_presses": 839,
+      "mouse_movement_pixels": 786665.7624541334,
+      "sessions": [
+        {
+          "start": "2026-04-25T18:10:14.065604",
+          "end": null
+        }
+      ]
+    },
+    "2026-04-26": {
+      "mouse_clicks": {
+        "left": 2035,
+        "right": 101,
+        "middle": 44
+      },
+      "keyboard_presses": 808,
+      "mouse_movement_pixels": 2631000.1579638133,
+      "sessions": [
+        {
+          "start": "2026-04-26T12:04:07.344985",
+          "end": null
+        }
+      ]
+    },
+    "2026-04-27": {
+      "mouse_clicks": {
+        "left": 1137,
+        "right": 27,
+        "middle": 27
+      },
+      "keyboard_presses": 1776,
+      "mouse_movement_pixels": 1812657.7101900564,
+      "sessions": [
+        {
+          "start": "2026-04-27T17:17:29.540217",
+          "end": null
+        }
+      ]
+    },
+    "2026-04-28": {
+      "mouse_clicks": {
+        "left": 31,
+        "right": 0,
+        "middle": 0
+      },
+      "keyboard_presses": 46,
+      "mouse_movement_pixels": 38951.0317287175,
+      "sessions": [
+        {
+          "start": "2026-04-28T12:42:39.101122",
+          "end": null
+        }
+      ]
+    },
+    "2026-04-29": {
+      "mouse_clicks": {
+        "left": 1042,
+        "right": 5,
+        "middle": 9
+      },
+      "keyboard_presses": 1297,
+      "mouse_movement_pixels": 1511008.1544471837,
+      "sessions": [
+        {
+          "start": "2026-04-29T16:04:50.008507",
+          "end": null
+        }
+      ]
+    },
+    "2026-05-02": {
+      "mouse_clicks": {
+        "left": 1043,
+        "right": 31,
+        "middle": 11
+      },
+      "keyboard_presses": 1632,
+      "mouse_movement_pixels": 1320859.1705127885,
+      "sessions": [
+        {
+          "start": "2026-05-02T18:36:57.898624",
+          "end": null
+        }
+      ]
+    },
+    "2026-05-03": {
+      "mouse_clicks": {
+        "left": 0,
+        "right": 0,
+        "middle": 0
+      },
+      "keyboard_presses": 0,
+      "mouse_movement_pixels": 0,
+      "sessions": [
+        {
+          "start": "2026-05-03T23:49:13.515951",
+          "end": null
+        }
+      ]
+    },
+    "2026-05-04": {
+      "mouse_clicks": {
+        "left": 50,
+        "right": 4,
+        "middle": 0
+      },
+      "keyboard_presses": 136,
+      "mouse_movement_pixels": 150019.23025834118,
+      "sessions": [
+        {
+          "start": "2026-05-04T20:17:19.062725",
+          "end": null
+        }
+      ]
+    },
+    "2026-05-05": {
+      "mouse_clicks": {
+        "left": 2235,
+        "right": 93,
+        "middle": 99
+      },
+      "keyboard_presses": 8999,
+      "mouse_movement_pixels": 2806169.0358168394,
+      "sessions": [
+        {
+          "start": "2026-05-05T06:04:18.347698",
+          "end": null
+        }
+      ]
+    },
+    "2026-05-06": {
+      "mouse_clicks": {
+        "left": 1625,
+        "right": 66,
+        "middle": 48
+      },
+      "keyboard_presses": 3840,
+      "mouse_movement_pixels": 1877649.6578960049,
+      "sessions": [
+        {
+          "start": "2026-05-06T13:56:27.903376",
+          "end": null
+        }
+      ]
+    },
+    "2026-05-07": {
+      "mouse_clicks": {
+        "left": 693,
+        "right": 9,
+        "middle": 20
+      },
+      "keyboard_presses": 2227,
+      "mouse_movement_pixels": 814828.6928986101,
+      "sessions": [
+        {
+          "start": "2026-05-07T19:50:05.047718",
+          "end": null
+        }
+      ]
+    },
+    "2026-05-09": {
+      "mouse_clicks": {
+        "left": 841,
+        "right": 66,
+        "middle": 36
+      },
+      "keyboard_presses": 703,
+      "mouse_movement_pixels": 978356.7081861577,
+      "sessions": [
+        {
+          "start": "2026-05-09T19:01:27.598608",
+          "end": null
+        }
+      ]
+    },
+    "2026-05-10": {
+      "mouse_clicks": {
+        "left": 0,
+        "right": 0,
+        "middle": 0
+      },
+      "keyboard_presses": 0,
+      "mouse_movement_pixels": 0,
+      "sessions": [
+        {
+          "start": "2026-05-10T19:45:32.413260",
+          "end": null
+        }
+      ]
+    },
+    "2026-05-11": {
+      "mouse_clicks": {
+        "left": 761,
+        "right": 294,
+        "middle": 2
+      },
+      "keyboard_presses": 10161,
+      "mouse_movement_pixels": 1448001.1116927133,
+      "sessions": [
+        {
+          "start": "2026-05-11T21:46:10.518095",
+          "end": null
+        }
+      ]
+    },
+    "2026-05-14": {
+      "mouse_clicks": {
+        "left": 690,
+        "right": 39,
+        "middle": 22
+      },
+      "keyboard_presses": 1488,
+      "mouse_movement_pixels": 928000.0969808917,
+      "sessions": [
+        {
+          "start": "2026-05-14T01:13:42.449141",
+          "end": null
+        }
+      ]
+    },
+    "2026-05-15": {
+      "mouse_clicks": {
+        "left": 616,
+        "right": 21,
+        "middle": 44
+      },
+      "keyboard_presses": 3078,
+      "mouse_movement_pixels": 934416.477017447,
+      "sessions": [
+        {
+          "start": "2026-05-15T02:11:56.494139",
+          "end": null
+        }
+      ]
+    },
+    "2026-05-18": {
+      "mouse_clicks": {
+        "left": 1029,
+        "right": 80,
+        "middle": 37
+      },
+      "keyboard_presses": 1147,
+      "mouse_movement_pixels": 1369002.8063540608,
+      "sessions": [
+        {
+          "start": "2026-05-18T06:39:23.427643",
+          "end": null
+        },
+        {
+          "start": "2026-05-18T18:24:42.137079",
+          "end": null
+        }
+      ]
+    },
+    "2026-05-19": {
+      "mouse_clicks": {
+        "left": 233,
+        "right": 7,
+        "middle": 0
+      },
+      "keyboard_presses": 82,
+      "mouse_movement_pixels": 149428.37568712997,
+      "sessions": [
+        {
+          "start": "2026-05-19T06:55:20.969343",
+          "end": null
+        }
+      ]
+    },
+    "2026-06-04": {
+      "mouse_clicks": {
+        "left": 890,
+        "right": 37,
+        "middle": 39
+      },
+      "keyboard_presses": 676,
+      "mouse_movement_pixels": 988941.0283087771,
+      "sessions": [
+        {
+          "start": "2026-06-04T20:19:23.104751",
+          "end": null
+        }
+      ]
+    },
+    "2026-06-05": {
+      "mouse_clicks": {
+        "left": 255,
+        "right": 14,
+        "middle": 2
+      },
+      "keyboard_presses": 805,
+      "mouse_movement_pixels": 516374.3997031659,
+      "sessions": [
+        {
+          "start": "2026-06-05T17:19:02.971623",
+          "end": null
+        }
+      ]
+    },
+    "2026-06-06": {
+      "mouse_clicks": {
+        "left": 568,
+        "right": 24,
+        "middle": 12
+      },
+      "keyboard_presses": 319,
+      "mouse_movement_pixels": 656621.3491898748,
+      "sessions": [
+        {
+          "start": "2026-06-06T19:26:24.235336",
+          "end": null
+        }
+      ]
+    },
+    "2026-06-07": {
+      "mouse_clicks": {
+        "left": 640,
+        "right": 45,
+        "middle": 25
+      },
+      "keyboard_presses": 549,
+      "mouse_movement_pixels": 930823.2881457759,
+      "sessions": [
+        {
+          "start": "2026-06-07T21:56:03.470653",
+          "end": null
+        }
+      ]
+    },
+    "2026-06-08": {
+      "mouse_clicks": {
+        "left": 136,
+        "right": 0,
+        "middle": 0
+      },
+      "keyboard_presses": 89,
+      "mouse_movement_pixels": 168003.8859835976,
+      "sessions": [
+        {
+          "start": "2026-06-08T21:34:52.376924",
+          "end": null
+        }
+      ]
+    },
+    "2026-06-09": {
+      "mouse_clicks": {
+        "left": 178,
+        "right": 1,
+        "middle": 9
+      },
+      "keyboard_presses": 195,
+      "mouse_movement_pixels": 367901.18898790923,
+      "sessions": [
+        {
+          "start": "2026-06-09T19:51:56.415967",
+          "end": null
+        }
+      ]
+    },
+    "2026-06-12": {
+      "mouse_clicks": {
+        "left": 160,
+        "right": 3,
+        "middle": 2
+      },
+      "keyboard_presses": 242,
+      "mouse_movement_pixels": 272160.2534770413,
+      "sessions": [
+        {
+          "start": "2026-06-12T02:54:25.486150",
+          "end": null
+        },
+        {
+          "start": "2026-06-12T22:44:06.499698",
+          "end": null
+        }
+      ]
+    },
+    "2026-06-14": {
+      "mouse_clicks": {
+        "left": 752,
+        "right": 22,
+        "middle": 22
+      },
+      "keyboard_presses": 1115,
+      "mouse_movement_pixels": 1444005.6316566882,
+      "sessions": [
+        {
+          "start": "2026-06-14T00:01:43.196095",
+          "end": null
+        },
+        {
+          "start": "2026-06-14T19:29:13.900371",
+          "end": null
+        }
+      ]
+    },
+    "2026-06-16": {
+      "mouse_clicks": {
+        "left": 949,
+        "right": 4,
+        "middle": 48
+      },
+      "keyboard_presses": 135,
+      "mouse_movement_pixels": 3046849.508070995,
+      "sessions": [
+        {
+          "start": "2026-06-16T01:31:20.158300",
+          "end": null
+        }
+      ]
+    },
+    "2026-06-17": {
+      "mouse_clicks": {
+        "left": 737,
+        "right": 3,
+        "middle": 27
+      },
+      "keyboard_presses": 684,
+      "mouse_movement_pixels": 996011.1495202931,
+      "sessions": [
+        {
+          "start": "2026-06-17T00:20:28.794258",
+          "end": null
+        }
+      ]
+    },
+    "2026-06-19": {
+      "mouse_clicks": {
+        "left": 418,
+        "right": 16,
+        "middle": 0
+      },
+      "keyboard_presses": 113,
+      "mouse_movement_pixels": 613840.9462589459,
+      "sessions": [
+        {
+          "start": "2026-06-19T07:48:02.177354",
+          "end": null
+        }
+      ]
+    },
+    "2026-06-20": {
+      "mouse_clicks": {
+        "left": 726,
+        "right": 3,
+        "middle": 42
+      },
+      "keyboard_presses": 330,
+      "mouse_movement_pixels": 1368002.0375390304,
+      "sessions": [
+        {
+          "start": "2026-06-20T09:50:39.690944",
+          "end": null
+        }
+      ]
+    },
+    "2026-06-23": {
+      "mouse_clicks": {
+        "left": 597,
+        "right": 17,
+        "middle": 27
+      },
+      "keyboard_presses": 773,
+      "mouse_movement_pixels": 845188.7695784137,
+      "sessions": [
+        {
+          "start": "2026-06-23T09:28:28.063373",
+          "end": null
+        }
+      ]
+    },
+    "2026-06-24": {
+      "mouse_clicks": {
+        "left": 718,
+        "right": 21,
+        "middle": 27
+      },
+      "keyboard_presses": 1244,
+      "mouse_movement_pixels": 1065299.8772945441,
+      "sessions": [
+        {
+          "start": "2026-06-24T12:55:55.549006",
+          "end": null
+        }
+      ]
+    },
+    "2026-06-25": {
+      "mouse_clicks": {
+        "left": 302,
+        "right": 2,
+        "middle": 2
+      },
+      "keyboard_presses": 2245,
+      "mouse_movement_pixels": 679776.4905846923,
+      "sessions": [
+        {
+          "start": "2026-06-25T12:12:16.715364",
+          "end": null
+        }
+      ]
+    },
+    "2026-06-26": {
+      "mouse_clicks": {
+        "left": 239,
+        "right": 2,
+        "middle": 12
+      },
+      "keyboard_presses": 316,
+      "mouse_movement_pixels": 426291.6341331406,
+      "sessions": [
+        {
+          "start": "2026-06-26T13:25:06.492152",
+          "end": null
+        }
+      ]
+    },
+    "2026-06-27": {
+      "mouse_clicks": {
+        "left": 189,
+        "right": 3,
+        "middle": 6
+      },
+      "keyboard_presses": 800,
+      "mouse_movement_pixels": 483510.9913053705,
+      "sessions": [
+        {
+          "start": "2026-06-27T18:21:47.306691",
+          "end": null
+        }
+      ]
+    },
+    "2026-06-28": {
+      "mouse_clicks": {
+        "left": 304,
+        "right": 2,
+        "middle": 19
+      },
+      "keyboard_presses": 731,
+      "mouse_movement_pixels": 576803.5167971974,
+      "sessions": [
+        {
+          "start": "2026-06-28T17:24:59.045905",
+          "end": null
+        }
+      ]
+    },
+    "2026-06-29": {
+      "mouse_clicks": {
+        "left": 164,
+        "right": 1,
+        "middle": 0
+      },
+      "keyboard_presses": 244,
+      "mouse_movement_pixels": 300023.93938480073,
+      "sessions": [
+        {
+          "start": "2026-06-29T17:09:47.451829",
+          "end": null
+        }
+      ]
+    },
+    "2026-06-30": {
+      "mouse_clicks": {
+        "left": 128,
+        "right": 0,
+        "middle": 2
+      },
+      "keyboard_presses": 115,
+      "mouse_movement_pixels": 218288.5944335515,
+      "sessions": [
+        {
+          "start": "2026-06-30T18:26:25.113569",
+          "end": null
+        }
+      ]
+    },
+    "2026-07-02": {
+      "mouse_clicks": {
+        "left": 632,
+        "right": 20,
+        "middle": 28
+      },
+      "keyboard_presses": 1312,
+      "mouse_movement_pixels": 1081546.64204695,
+      "sessions": [
+        {
+          "start": "2026-07-02T00:37:26.096600",
+          "end": null
+        },
+        {
+          "start": "2026-07-02T19:22:19.999364",
+          "end": null
+        }
+      ]
+    },
+    "2026-07-03": {
+      "mouse_clicks": {
+        "left": 171,
+        "right": 0,
+        "middle": 7
+      },
+      "keyboard_presses": 207,
+      "mouse_movement_pixels": 264181.7242836531,
+      "sessions": [
+        {
+          "start": "2026-07-03T20:51:07.753369",
+          "end": null
+        }
+      ]
+    },
+    "2026-07-04": {
+      "mouse_clicks": {
+        "left": 159,
+        "right": 4,
+        "middle": 9
+      },
+      "keyboard_presses": 90,
+      "mouse_movement_pixels": 294001.38029491896,
+      "sessions": [
+        {
+          "start": "2026-07-04T17:30:33.312005",
+          "end": null
+        }
+      ]
+    },
+    "2026-07-05": {
+      "mouse_clicks": {
+        "left": 69,
+        "right": 1,
+        "middle": 1
+      },
+      "keyboard_presses": 223,
+      "mouse_movement_pixels": 162264.43441037697,
+      "sessions": [
+        {
+          "start": "2026-07-05T21:39:34.472432",
+          "end": null
+        }
+      ]
+    },
+    "2026-07-06": {
+      "mouse_clicks": {
+        "left": 239,
+        "right": 0,
+        "middle": 8
+      },
+      "keyboard_presses": 1374,
+      "mouse_movement_pixels": 566802.5575878072,
+      "sessions": [
+        {
+          "start": "2026-07-06T01:24:08.902117",
+          "end": null
+        }
+      ]
+    },
+    "2026-07-07": {
+      "mouse_clicks": {
+        "left": 892,
+        "right": 15,
+        "middle": 19
+      },
+      "keyboard_presses": 2101,
+      "mouse_movement_pixels": 1119002.56569022,
+      "sessions": [
+        {
+          "start": "2026-07-07T00:35:28.277246",
+          "end": null
+        }
+      ]
+    },
+    "2026-07-08": {
+      "mouse_clicks": {
+        "left": 458,
+        "right": 4,
+        "middle": 31
+      },
+      "keyboard_presses": 3895,
+      "mouse_movement_pixels": 827520.6493575972,
+      "sessions": [
+        {
+          "start": "2026-07-08T05:08:57.002874",
+          "end": null
+        }
+      ]
+    },
+    "2026-07-09": {
+      "mouse_clicks": {
+        "left": 1906,
         "right": 140,
+        "middle": 61
+      },
+      "keyboard_presses": 8830,
+      "mouse_movement_pixels": 2600651.765681322,
+      "sessions": [
+        {
+          "start": "2026-07-09T03:52:36.836604",
+          "end": null
+        }
+      ]
+    },
+    "2026-07-10": {
+      "mouse_clicks": {
+        "left": 871,
+        "right": 324,
+        "middle": 17
+      },
+      "keyboard_presses": 13589,
+      "mouse_movement_pixels": 2219036.238849078,
+      "sessions": [
+        {
+          "start": "2026-07-10T05:09:46.081907",
+          "end": null
+        }
+      ]
+    },
+    "2026-07-11": {
+      "mouse_clicks": {
+        "left": 1208,
+        "right": 329,
+        "middle": 23
+      },
+      "keyboard_presses": 9195,
+      "mouse_movement_pixels": 2098950.697358329,
+      "sessions": [
+        {
+          "start": "2026-07-11T03:57:38.417690",
+          "end": null
+        }
+      ]
+    },
+    "2026-07-12": {
+      "mouse_clicks": {
+        "left": 1331,
+        "right": 657,
+        "middle": 32
+      },
+      "keyboard_presses": 18380,
+      "mouse_movement_pixels": 3257713.36851672,
+      "sessions": [
+        {
+          "start": "2026-07-12T03:55:34.548347",
+          "end": null
+        }
+      ]
+    },
+    "2026-07-13": {
+      "mouse_clicks": {
+        "left": 1504,
+        "right": 550,
+        "middle": 32
+      },
+      "keyboard_presses": 19653,
+      "mouse_movement_pixels": 2525300.71740036,
+      "sessions": [
+        {
+          "start": "2026-07-13T04:16:17.721982",
+          "end": null
+        }
+      ]
+    },
+    "2026-07-14": {
+      "mouse_clicks": {
+        "left": 998,
+        "right": 857,
+        "middle": 54
+      },
+      "keyboard_presses": 8985,
+      "mouse_movement_pixels": 1811000.1916246808,
+      "sessions": [
+        {
+          "start": "2026-07-14T07:13:53.299095",
+          "end": null
+        }
+      ]
+    },
+    "2026-07-15": {
+      "mouse_clicks": {
+        "left": 138,
+        "right": 0,
+        "middle": 18
+      },
+      "keyboard_presses": 936,
+      "mouse_movement_pixels": 460063.8201226017,
+      "sessions": [
+        {
+          "start": "2026-07-15T05:40:07.711658",
+          "end": null
+        }
+      ]
+    },
+    "2026-07-16": {
+      "mouse_clicks": {
+        "left": 814,
+        "right": 47,
+        "middle": 84
+      },
+      "keyboard_presses": 2076,
+      "mouse_movement_pixels": 1173893.0186763084,
+      "sessions": [
+        {
+          "start": "2026-07-16T07:25:55.674041",
+          "end": null
+        }
+      ]
+    },
+    "2026-07-17": {
+      "mouse_clicks": {
+        "left": 1264,
+        "right": 459,
+        "middle": 36
+      },
+      "keyboard_presses": 15802,
+      "mouse_movement_pixels": 2862005.088055931,
+      "sessions": [
+        {
+          "start": "2026-07-17T10:37:29.027538",
+          "end": null
+        }
+      ]
+    },
+    "2026-07-18": {
+      "mouse_clicks": {
+        "left": 1932,
+        "right": 1176,
+        "middle": 24
+      },
+      "keyboard_presses": 24047,
+      "mouse_movement_pixels": 3762005.0793188913,
+      "sessions": [
+        {
+          "start": "2026-07-18T07:46:22.062695",
+          "end": null
+        }
+      ]
+    },
+    "2026-07-19": {
+      "mouse_clicks": {
+        "left": 3055,
+        "right": 1862,
+        "middle": 112
+      },
+      "keyboard_presses": 34182,
+      "mouse_movement_pixels": 5126683.710132277,
+      "sessions": [
+        {
+          "start": "2026-07-19T07:41:57.896788",
+          "end": null
+        }
+      ]
+    },
+    "2026-07-20": {
+      "mouse_clicks": {
+        "left": 1307,
+        "right": 854,
+        "middle": 20
+      },
+      "keyboard_presses": 21830,
+      "mouse_movement_pixels": 3066833.3778709914,
+      "sessions": [
+        {
+          "start": "2026-07-20T08:49:42.022027",
+          "end": null
+        }
+      ]
+    },
+    "2026-07-21": {
+      "mouse_clicks": {
+        "left": 1322,
+        "right": 1155,
+        "middle": 9
+      },
+      "keyboard_presses": 22208,
+      "mouse_movement_pixels": 1950004.5569689348,
+      "sessions": [
+        {
+          "start": "2026-07-21T10:26:55.203081",
+          "end": null
+        }
+      ]
+    },
+    "2026-07-22": {
+      "mouse_clicks": {
+        "left": 893,
+        "right": 1570,
+        "middle": 9
+      },
+      "keyboard_presses": 13206,
+      "mouse_movement_pixels": 2189000.8814008096,
+      "sessions": [
+        {
+          "start": "2026-07-22T08:02:51.489888",
+          "end": null
+        }
+      ]
+    },
+    "2026-07-23": {
+      "mouse_clicks": {
+        "left": 430,
+        "right": 2,
+        "middle": 6
+      },
+      "keyboard_presses": 1466,
+      "mouse_movement_pixels": 772591.5032309575,
+      "sessions": [
+        {
+          "start": "2026-07-23T08:27:08.524530",
+          "end": null
+        }
+      ]
+    },
+    "2026-07-24": {
+      "mouse_clicks": {
+        "left": 1497,
+        "right": 322,
+        "middle": 19
+      },
+      "keyboard_presses": 48577,
+      "mouse_movement_pixels": 2767445.8291784665,
+      "sessions": [
+        {
+          "start": "2026-07-24T11:05:13.369180",
+          "end": null
+        }
+      ]
+    },
+    "2026-07-25": {
+      "mouse_clicks": {
+        "left": 1049,
+        "right": 266,
+        "middle": 17
+      },
+      "keyboard_presses": 25502,
+      "mouse_movement_pixels": 1599161.7275030771,
+      "sessions": [
+        {
+          "start": "2026-07-25T08:11:47.426472",
+          "end": null
+        }
+      ]
+    },
+    "2026-07-26": {
+      "mouse_clicks": {
+        "left": 652,
+        "right": 125,
+        "middle": 7
+      },
+      "keyboard_presses": 17258,
+      "mouse_movement_pixels": 1567610.874669464,
+      "sessions": [
+        {
+          "start": "2026-07-26T07:58:06.893666",
+          "end": null
+        }
+      ]
+    },
+    "2026-07-27": {
+      "mouse_clicks": {
+        "left": 611,
+        "right": 85,
+        "middle": 28
+      },
+      "keyboard_presses": 22682,
+      "mouse_movement_pixels": 1710000.503714356,
+      "sessions": [
+        {
+          "start": "2026-07-27T08:47:59.455702",
+          "end": null
+        }
+      ]
+    },
+    "2026-07-28": {
+      "mouse_clicks": {
+        "left": 1042,
+        "right": 45,
+        "middle": 29
+      },
+      "keyboard_presses": 23424,
+      "mouse_movement_pixels": 2680000.5513700335,
+      "sessions": [
+        {
+          "start": "2026-07-28T11:54:33.863342",
+          "end": null
+        }
+      ]
+    },
+    "2026-07-29": {
+      "mouse_clicks": {
+        "left": 1240,
+        "right": 81,
+        "middle": 47
+      },
+      "keyboard_presses": 12300,
+      "mouse_movement_pixels": 2126245.326317443,
+      "sessions": [
+        {
+          "start": "2026-07-29T08:54:25.552821",
+          "end": null
+        }
+      ]
+    },
+    "2026-07-30": {
+      "mouse_clicks": {
+        "left": 763,
+        "right": 37,
+        "middle": 46
+      },
+      "keyboard_presses": 19633,
+      "mouse_movement_pixels": 1434128.6840832252,
+      "sessions": [
+        {
+          "start": "2026-07-30T08:58:39.699658",
+          "end": null
+        }
+      ]
+    },
+    "2026-07-31": {
+      "mouse_clicks": {
+        "left": 981,
+        "right": 26,
+        "middle": 44
+      },
+      "keyboard_presses": 1336,
+      "mouse_movement_pixels": 1245439.2988773708,
+      "sessions": [
+        {
+          "start": "2026-07-31T11:11:08.892425",
+          "end": null
+        }
+      ]
+    },
+    "2026-08-01": {
+      "mouse_clicks": {
+        "left": 978,
+        "right": 149,
+        "middle": 75
+      },
+      "keyboard_presses": 18064,
+      "mouse_movement_pixels": 2164141.8307335284,
+      "sessions": [
+        {
+          "start": "2026-08-01T09:03:21.175367",
+          "end": null
+        }
+      ]
+    },
+    "2026-08-02": {
+      "mouse_clicks": {
+        "left": 265,
+        "right": 5,
+        "middle": 27
+      },
+      "keyboard_presses": 1463,
+      "mouse_movement_pixels": 553001.4283862743,
+      "sessions": [
+        {
+          "start": "2026-08-02T07:42:46.648811",
+          "end": null
+        }
+      ]
+    },
+    "2026-08-03": {
+      "mouse_clicks": {
+        "left": 173,
+        "right": 5,
+        "middle": 9
+      },
+      "keyboard_presses": 2225,
+      "mouse_movement_pixels": 422015.34121966874,
+      "sessions": [
+        {
+          "start": "2026-08-03T10:25:27.794243",
+          "end": null
+        }
+      ]
+    },
+    "2026-08-04": {
+      "mouse_clicks": {
+        "left": 700,
+        "right": 10,
+        "middle": 42
+      },
+      "keyboard_presses": 4598,
+      "mouse_movement_pixels": 1087594.5750606908,
+      "sessions": [
+        {
+          "start": "2026-08-04T14:27:36.975242",
+          "end": null
+        }
+      ]
+    },
+    "2026-08-05": {
+      "mouse_clicks": {
+        "left": 1535,
+        "right": 74,
         "middle": 30
       },
-      "keyboard_presses": 7061,
-      "mouse_movement_pixels": 2219869.9376506405,
+      "keyboard_presses": 9737,
+      "mouse_movement_pixels": 2723661.8849704266,
       "sessions": [
         {
-          "start": "2026-01-13T17:58:26.821256",
+          "start": "2026-08-05T09:45:13.124021",
           "end": null
         }
       ]
     },
-    "2026-01-14": {
+    "2026-08-06": {
       "mouse_clicks": {
-        "left": 1400,
+        "left": 1128,
+        "right": 41,
+        "middle": 19
+      },
+      "keyboard_presses": 11916,
+      "mouse_movement_pixels": 1946117.832452815,
+      "sessions": [
+        {
+          "start": "2026-08-06T08:44:08.739427",
+          "end": null
+        }
+      ]
+    },
+    "2026-08-07": {
+      "mouse_clicks": {
+        "left": 1191,
+        "right": 10,
+        "middle": 156
+      },
+      "keyboard_presses": 944,
+      "mouse_movement_pixels": 3000009.8427858166,
+      "sessions": [
+        {
+          "start": "2026-08-07T13:24:35.601632",
+          "end": null
+        }
+      ]
+    },
+    "2026-08-08": {
+      "mouse_clicks": {
+        "left": 656,
+        "right": 24,
+        "middle": 25
+      },
+      "keyboard_presses": 946,
+      "mouse_movement_pixels": 785910.0566816292,
+      "sessions": [
+        {
+          "start": "2026-08-08T08:49:25.763826",
+          "end": null
+        }
+      ]
+    },
+    "2026-08-09": {
+      "mouse_clicks": {
+        "left": 744,
+        "right": 9,
+        "middle": 38
+      },
+      "keyboard_presses": 4405,
+      "mouse_movement_pixels": 1524730.5822121054,
+      "sessions": [
+        {
+          "start": "2026-08-09T08:39:41.105874",
+          "end": null
+        }
+      ]
+    },
+    "2026-08-10": {
+      "mouse_clicks": {
+        "left": 823,
+        "right": 15,
+        "middle": 50
+      },
+      "keyboard_presses": 335,
+      "mouse_movement_pixels": 1417471.5724261254,
+      "sessions": [
+        {
+          "start": "2026-08-10T09:41:14.170454",
+          "end": null
+        }
+      ]
+    },
+    "2026-08-11": {
+      "mouse_clicks": {
+        "left": 565,
+        "right": 13,
+        "middle": 48
+      },
+      "keyboard_presses": 2383,
+      "mouse_movement_pixels": 840758.255362348,
+      "sessions": [
+        {
+          "start": "2026-08-11T14:31:18.949213",
+          "end": null
+        }
+      ]
+    },
+    "2026-08-12": {
+      "mouse_clicks": {
+        "left": 601,
+        "right": 15,
+        "middle": 6
+      },
+      "keyboard_presses": 571,
+      "mouse_movement_pixels": 678009.6343396406,
+      "sessions": [
+        {
+          "start": "2026-08-12T07:35:22.817749",
+          "end": null
+        }
+      ]
+    },
+    "2026-08-13": {
+      "mouse_clicks": {
+        "left": 1361,
+        "right": 76,
+        "middle": 47
+      },
+      "keyboard_presses": 5971,
+      "mouse_movement_pixels": 1497238.978564188,
+      "sessions": [
+        {
+          "start": "2026-08-13T11:29:55.436101",
+          "end": null
+        }
+      ]
+    },
+    "2026-08-14": {
+      "mouse_clicks": {
+        "left": 1411,
+        "right": 194,
+        "middle": 10
+      },
+      "keyboard_presses": 10717,
+      "mouse_movement_pixels": 1649105.8366299989,
+      "sessions": [
+        {
+          "start": "2026-08-14T13:05:56.314366",
+          "end": null
+        }
+      ]
+    },
+    "2026-08-15": {
+      "mouse_clicks": {
+        "left": 757,
+        "right": 45,
+        "middle": 16
+      },
+      "keyboard_presses": 4317,
+      "mouse_movement_pixels": 1376906.397301674,
+      "sessions": [
+        {
+          "start": "2026-08-15T07:34:35.436813",
+          "end": null
+        }
+      ]
+    },
+    "2026-08-16": {
+      "mouse_clicks": {
+        "left": 224,
+        "right": 12,
+        "middle": 18
+      },
+      "keyboard_presses": 2376,
+      "mouse_movement_pixels": 574430.1917406924,
+      "sessions": [
+        {
+          "start": "2026-08-16T08:54:15.316223",
+          "end": null
+        }
+      ]
+    },
+    "2026-08-17": {
+      "mouse_clicks": {
+        "left": 2919,
+        "right": 218,
+        "middle": 14
+      },
+      "keyboard_presses": 22922,
+      "mouse_movement_pixels": 3615000.0605547554,
+      "sessions": [
+        {
+          "start": "2026-08-17T09:41:41.567460",
+          "end": null
+        }
+      ]
+    },
+    "2026-08-18": {
+      "mouse_clicks": {
+        "left": 1187,
+        "right": 92,
+        "middle": 5
+      },
+      "keyboard_presses": 7450,
+      "mouse_movement_pixels": 879520.3571591466,
+      "sessions": [
+        {
+          "start": "2026-08-18T14:04:46.300286",
+          "end": null
+        }
+      ]
+    },
+    "2026-08-19": {
+      "mouse_clicks": {
+        "left": 4136,
+        "right": 440,
+        "middle": 7
+      },
+      "keyboard_presses": 41376,
+      "mouse_movement_pixels": 7053221.860083891,
+      "sessions": [
+        {
+          "start": "2026-08-19T12:41:29.221341",
+          "end": null
+        }
+      ]
+    },
+    "2026-08-20": {
+      "mouse_clicks": {
+        "left": 1423,
+        "right": 159,
+        "middle": 6
+      },
+      "keyboard_presses": 7007,
+      "mouse_movement_pixels": 1259413.2194549476,
+      "sessions": [
+        {
+          "start": "2026-08-20T10:10:04.589058",
+          "end": null
+        }
+      ]
+    },
+    "2026-08-21": {
+      "mouse_clicks": {
+        "left": 1584,
+        "right": 98,
+        "middle": 2
+      },
+      "keyboard_presses": 4873,
+      "mouse_movement_pixels": 1521545.0457261314,
+      "sessions": [
+        {
+          "start": "2026-08-21T12:40:28.386834",
+          "end": null
+        },
+        {
+          "start": "2026-08-21T22:53:07.879858",
+          "end": null
+        }
+      ]
+    },
+    "2026-08-22": {
+      "mouse_clicks": {
+        "left": 1511,
+        "right": 54,
+        "middle": 45
+      },
+      "keyboard_presses": 18059,
+      "mouse_movement_pixels": 6005926.638307351,
+      "sessions": [
+        {
+          "start": "2026-08-22T03:28:24.416118",
+          "end": null
+        },
+        {
+          "start": "2026-08-22T09:06:24.933218",
+          "end": null
+        }
+      ]
+    },
+    "2026-08-23": {
+      "mouse_clicks": {
+        "left": 1554,
         "right": 55,
         "middle": 20
       },
-      "keyboard_presses": 3481,
-      "mouse_movement_pixels": 1457916.0318636622,
+      "keyboard_presses": 7934,
+      "mouse_movement_pixels": 2059022.1643405086,
       "sessions": [
         {
-          "start": "2026-01-14T18:01:09.945081",
-          "end": null
-        }
-      ]
-    },
-    "2026-01-17": {
-      "mouse_clicks": {
-        "left": 729,
-        "right": 25,
-        "middle": 0
-      },
-      "keyboard_presses": 25,
-      "mouse_movement_pixels": 672000.7402522818,
-      "sessions": [
-        {
-          "start": "2026-01-17T02:47:15.729048",
+          "start": "2026-08-23T02:57:24.627920",
           "end": null
         },
         {
-          "start": "2026-01-17T03:05:59.330095",
-          "end": null
-        },
-        {
-          "start": "2026-01-17T17:07:41.448282",
+          "start": "2026-08-23T18:54:23.194306",
           "end": null
         }
       ]
     },
-    "2026-01-18": {
+    "2026-08-24": {
       "mouse_clicks": {
-        "left": 388,
-        "right": 23,
-        "middle": 8
+        "left": 802,
+        "right": 8,
+        "middle": 22
       },
-      "keyboard_presses": 268,
-      "mouse_movement_pixels": 370976.6236914632,
+      "keyboard_presses": 1934,
+      "mouse_movement_pixels": 1324003.0336114925,
       "sessions": [
         {
-          "start": "2026-01-18T16:20:00.000643",
+          "start": "2026-08-24T09:28:35.497882",
           "end": null
         }
       ]
     },
-    "2026-01-19": {
+    "2026-08-25": {
       "mouse_clicks": {
-        "left": 1682,
-        "right": 41,
-        "middle": 67
-      },
-      "keyboard_presses": 1873,
-      "mouse_movement_pixels": 1497000.5324424775,
-      "sessions": [
-        {
-          "start": "2026-01-19T03:38:35.125508",
-          "end": null
-        }
-      ]
-    },
-    "2026-01-20": {
-      "mouse_clicks": {
-        "left": 732,
-        "right": 17,
-        "middle": 11
-      },
-      "keyboard_presses": 3742,
-      "mouse_movement_pixels": 883872.1524541075,
-      "sessions": [
-        {
-          "start": "2026-01-20T03:05:25.504163",
-          "end": null
-        }
-      ]
-    },
-    "2026-01-21": {
-      "mouse_clicks": {
-        "left": 1937,
-        "right": 89,
-        "middle": 90
-      },
-      "keyboard_presses": 3733,
-      "mouse_movement_pixels": 2278132.9666347923,
-      "sessions": [
-        {
-          "start": "2026-01-21T04:59:30.567852",
-          "end": null
-        }
-      ]
-    },
-    "2026-01-22": {
-      "mouse_clicks": {
-        "left": 856,
-        "right": 43,
-        "middle": 11
-      },
-      "keyboard_presses": 3553,
-      "mouse_movement_pixels": 1035318.2331571954,
-      "sessions": [
-        {
-          "start": "2026-01-22T07:39:39.219309",
-          "end": null
-        }
-      ]
-    },
-    "2026-01-24": {
-      "mouse_clicks": {
-        "left": 1348,
-        "right": 199,
-        "middle": 10
-      },
-      "keyboard_presses": 3176,
-      "mouse_movement_pixels": 1375373.5767704246,
-      "sessions": [
-        {
-          "start": "2026-01-24T18:33:18.220670",
-          "end": null
-        }
-      ]
-    },
-    "2026-01-25": {
-      "mouse_clicks": {
-        "left": 1720,
-        "right": 347,
-        "middle": 16
-      },
-      "keyboard_presses": 8441,
-      "mouse_movement_pixels": 1743362.141329107,
-      "sessions": [
-        {
-          "start": "2026-01-25T08:09:40.374834",
-          "end": null
-        }
-      ]
-    },
-    "2026-01-26": {
-      "mouse_clicks": {
-        "left": 1417,
-        "right": 183,
-        "middle": 27
-      },
-      "keyboard_presses": 2503,
-      "mouse_movement_pixels": 1415615.7935836057,
-      "sessions": [
-        {
-          "start": "2026-01-26T08:27:20.514389",
-          "end": null
-        }
-      ]
-    },
-    "2026-01-27": {
-      "mouse_clicks": {
-        "left": 417,
-        "right": 57,
-        "middle": 23
-      },
-      "keyboard_presses": 136,
-      "mouse_movement_pixels": 500679.7131862185,
-      "sessions": [
-        {
-          "start": "2026-01-27T18:00:47.117037",
-          "end": null
-        }
-      ]
-    },
-    "2026-01-28": {
-      "mouse_clicks": {
-        "left": 564,
-        "right": 32,
-        "middle": 23
-      },
-      "keyboard_presses": 1160,
-      "mouse_movement_pixels": 655000.7480757507,
-      "sessions": [
-        {
-          "start": "2026-01-28T11:19:26.600927",
-          "end": null
-        }
-      ]
-    },
-    "2026-01-29": {
-      "mouse_clicks": {
-        "left": 90,
-        "right": 12,
-        "middle": 0
-      },
-      "keyboard_presses": 288,
-      "mouse_movement_pixels": 169443.10860724677,
-      "sessions": [
-        {
-          "start": "2026-01-29T16:54:22.525047",
-          "end": null
-        }
-      ]
-    },
-    "2026-01-31": {
-      "mouse_clicks": {
-        "left": 398,
-        "right": 14,
-        "middle": 3
-      },
-      "keyboard_presses": 485,
-      "mouse_movement_pixels": 617002.4651524519,
-      "sessions": [
-        {
-          "start": "2026-01-31T18:44:12.732618",
-          "end": null
-        }
-      ]
-    },
-    "2026-02-01": {
-      "mouse_clicks": {
-        "left": 405,
-        "right": 9,
-        "middle": 11
-      },
-      "keyboard_presses": 2097,
-      "mouse_movement_pixels": 482044.8942276415,
-      "sessions": [
-        {
-          "start": "2026-02-01T18:02:29.013360",
-          "end": null
-        }
-      ]
-    },
-    "2026-02-02": {
-      "mouse_clicks": {
-        "left": 531,
-        "right": 19,
+        "left": 1948,
+        "right": 277,
         "middle": 13
       },
-      "keyboard_presses": 3027,
-      "mouse_movement_pixels": 707948.5986644119,
+      "keyboard_presses": 26160,
+      "mouse_movement_pixels": 7318002.021967875,
       "sessions": [
         {
-          "start": "2026-02-02T11:53:48.956983",
+          "start": "2026-08-25T13:29:40.060227",
           "end": null
         }
       ]
     },
-    "2026-02-03": {
+    "2026-08-26": {
       "mouse_clicks": {
-        "left": 615,
-        "right": 25,
-        "middle": 12
+        "left": 1096,
+        "right": 40,
+        "middle": 14
       },
-      "keyboard_presses": 178001,
-      "mouse_movement_pixels": 918004.6176989682,
+      "keyboard_presses": 12485,
+      "mouse_movement_pixels": 3966001.044906818,
       "sessions": [
         {
-          "start": "2026-02-03T12:06:37.210259",
+          "start": "2026-08-26T10:09:53.044500",
           "end": null
         }
       ]
     },
-    "2026-02-04": {
+    "2026-08-27": {
       "mouse_clicks": {
-        "left": 676,
-        "right": 77,
-        "middle": 12
+        "left": 256,
+        "right": 2,
+        "middle": 14
       },
-      "keyboard_presses": 804,
-      "mouse_movement_pixels": 805233.3573994078,
+      "keyboard_presses": 472,
+      "mouse_movement_pixels": 497002.39754115866,
       "sessions": [
         {
-          "start": "2026-02-04T17:22:30.504612",
+          "start": "2026-08-27T10:12:28.963766",
+          "end": null
+        }
+      ]
+    },
+    "2026-08-28": {
+      "mouse_clicks": {
+        "left": 3436,
+        "right": 797,
+        "middle": 84
+      },
+      "keyboard_presses": 14525,
+      "mouse_movement_pixels": 5812267.275611144,
+      "sessions": [
+        {
+          "start": "2026-08-28T12:26:59.532802",
+          "end": null
+        }
+      ]
+    },
+    "2026-08-29": {
+      "mouse_clicks": {
+        "left": 145,
+        "right": 1,
+        "middle": 7
+      },
+      "keyboard_presses": 278,
+      "mouse_movement_pixels": 303953.27856354567,
+      "sessions": [
+        {
+          "start": "2026-08-29T09:29:13.509329",
+          "end": null
+        }
+      ]
+    },
+    "2026-08-30": {
+      "mouse_clicks": {
+        "left": 181,
+        "right": 0,
+        "middle": 2
+      },
+      "keyboard_presses": 326,
+      "mouse_movement_pixels": 280115.4979493657,
+      "sessions": [
+        {
+          "start": "2026-08-30T05:26:08.993076",
           "end": null
         },
         {
-          "start": "2026-02-04T23:03:45.065829",
+          "start": "2026-08-30T21:40:48.656578",
           "end": null
         }
       ]
     },
-    "2026-02-07": {
+    "2026-08-31": {
       "mouse_clicks": {
-        "left": 451,
-        "right": 24,
-        "middle": 24
-      },
-      "keyboard_presses": 1561,
-      "mouse_movement_pixels": 587964.3881504858,
-      "sessions": [
-        {
-          "start": "2026-02-07T15:34:28.138940",
-          "end": null
-        }
-      ]
-    },
-    "2026-02-08": {
-      "mouse_clicks": {
-        "left": 1005,
-        "right": 91,
-        "middle": 43
-      },
-      "keyboard_presses": 2366,
-      "mouse_movement_pixels": 1065000.3450308472,
-      "sessions": [
-        {
-          "start": "2026-02-08T10:43:52.323916",
-          "end": null
-        }
-      ]
-    },
-    "2026-02-09": {
-      "mouse_clicks": {
-        "left": 685,
-        "right": 57,
-        "middle": 25
-      },
-      "keyboard_presses": 365,
-      "mouse_movement_pixels": 891752.4101245076,
-      "sessions": [
-        {
-          "start": "2026-02-09T13:49:59.215318",
-          "end": null
-        }
-      ]
-    },
-    "2026-02-10": {
-      "mouse_clicks": {
-        "left": 207,
-        "right": 21,
-        "middle": 3
-      },
-      "keyboard_presses": 910,
-      "mouse_movement_pixels": 316654.615014207,
-      "sessions": [
-        {
-          "start": "2026-02-10T11:47:07.194227",
-          "end": null
-        }
-      ]
-    },
-    "2026-02-11": {
-      "mouse_clicks": {
-        "left": 199,
-        "right": 18,
-        "middle": 5
-      },
-      "keyboard_presses": 466,
-      "mouse_movement_pixels": 345046.0546516505,
-      "sessions": [
-        {
-          "start": "2026-02-11T13:00:46.828553",
-          "end": null
-        }
-      ]
-    },
-    "2026-02-12": {
-      "mouse_clicks": {
-        "left": 1000,
-        "right": 20,
+        "left": 579,
+        "right": 6,
         "middle": 19
       },
-      "keyboard_presses": 1974,
-      "mouse_movement_pixels": 997229.0994787663,
+      "keyboard_presses": 4505,
+      "mouse_movement_pixels": 963578.1651496013,
       "sessions": [
         {
-          "start": "2026-02-12T17:43:42.879486",
+          "start": "2026-08-31T09:36:14.999184",
           "end": null
         }
       ]
     },
-    "2026-02-14": {
+    "2026-09-01": {
       "mouse_clicks": {
-        "left": 280,
-        "right": 24,
-        "middle": 3
+        "left": 894,
+        "right": 71,
+        "middle": 2
       },
-      "keyboard_presses": 1369,
-      "mouse_movement_pixels": 451729.39457830024,
+      "keyboard_presses": 6913,
+      "mouse_movement_pixels": 2570538.345118935,
       "sessions": [
         {
-          "start": "2026-02-14T13:31:52.073865",
+          "start": "2026-09-01T18:04:53.172173",
           "end": null
         }
       ]
     },
-    "2026-02-15": {
+    "2026-09-02": {
       "mouse_clicks": {
-        "left": 249,
-        "right": 9,
-        "middle": 8
-      },
-      "keyboard_presses": 585,
-      "mouse_movement_pixels": 342006.40074140695,
-      "sessions": [
-        {
-          "start": "2026-02-15T11:36:12.375497",
-          "end": null
-        }
-      ]
-    },
-    "2026-02-16": {
-      "mouse_clicks": {
-        "left": 843,
-        "right": 65,
-        "middle": 24
-      },
-      "keyboard_presses": 767,
-      "mouse_movement_pixels": 1117002.6863360244,
-      "sessions": [
-        {
-          "start": "2026-02-16T12:11:11.727336",
-          "end": null
-        }
-      ]
-    },
-    "2026-02-17": {
-      "mouse_clicks": {
-        "left": 1347,
-        "right": 153,
-        "middle": 21
-      },
-      "keyboard_presses": 10166,
-      "mouse_movement_pixels": 2883009.4682769543,
-      "sessions": [
-        {
-          "start": "2026-02-17T11:25:44.079892",
-          "end": null
-        }
-      ]
-    },
-    "2026-02-18": {
-      "mouse_clicks": {
-        "left": 17,
+        "left": 67,
         "right": 0,
         "middle": 0
       },
-      "keyboard_presses": 4,
-      "mouse_movement_pixels": 22331.794846496396,
+      "keyboard_presses": 369,
+      "mouse_movement_pixels": 185391.15334280327,
       "sessions": [
         {
-          "start": "2026-02-18T14:16:02.756468",
+          "start": "2026-09-02T08:02:58.447740",
           "end": null
         }
       ]
     },
-    "2026-02-21": {
+    "2026-09-03": {
       "mouse_clicks": {
-        "left": 2449,
-        "right": 414,
-        "middle": 37
+        "left": 46,
+        "right": 0,
+        "middle": 1
       },
-      "keyboard_presses": 6952,
-      "mouse_movement_pixels": 1907645.792168749,
+      "keyboard_presses": 74,
+      "mouse_movement_pixels": 102727.98641024066,
       "sessions": [
         {
-          "start": "2026-02-21T03:12:52.214866",
+          "start": "2026-09-03T05:33:03.382053",
           "end": null
         },
         {
-          "start": "2026-02-21T15:55:53.805018",
+          "start": "2026-09-03T19:29:11.486008",
           "end": null
         }
       ]
     },
-    "2026-02-22": {
-      "mouse_clicks": {
-        "left": 600,
-        "right": 26,
-        "middle": 6
-      },
-      "keyboard_presses": 1135,
-      "mouse_movement_pixels": 810761.0807164483,
-      "sessions": [
-        {
-          "start": "2026-02-22T17:52:20.879375",
-          "end": null
-        }
-      ]
-    },
-    "2026-02-23": {
-      "mouse_clicks": {
-        "left": 124,
-        "right": 12,
-        "middle": 0
-      },
-      "keyboard_presses": 316,
-      "mouse_movement_pixels": 126955.75399237804,
-      "sessions": [
-        {
-          "start": "2026-02-23T19:46:52.088547",
-          "end": null
-        }
-      ]
-    },
-    "2026-02-24": {
-      "mouse_clicks": {
-        "left": 557,
-        "right": 34,
-        "middle": 19
-      },
-      "keyboard_presses": 802,
-      "mouse_movement_pixels": 796155.0330177133,
-      "sessions": [
-        {
-          "start": "2026-02-24T16:43:52.861008",
-          "end": null
-        }
-      ]
-    },
-    "2026-02-25": {
-      "mouse_clicks": {
-        "left": 366,
-        "right": 50,
-        "middle": 16
-      },
-      "keyboard_presses": 934,
-      "mouse_movement_pixels": 505616.5644762176,
-      "sessions": [
-        {
-          "start": "2026-02-25T13:09:10.617843",
-          "end": null
-        }
-      ]
-    },
-    "2026-02-28": {
-      "mouse_clicks": {
-        "left": 361,
-        "right": 35,
-        "middle": 17
-      },
-      "keyboard_presses": 668,
-      "mouse_movement_pixels": 521803.30342086084,
-      "sessions": [
-        {
-          "start": "2026-02-28T19:55:41.159859",
-          "end": null
-        }
-      ]
-    },
-    "2026-03-01": {
-      "mouse_clicks": {
-        "left": 214,
-        "right": 14,
-        "middle": 9
-      },
-      "keyboard_presses": 102,
-      "mouse_movement_pixels": 262826.4606739828,
-      "sessions": [
-        {
-          "start": "2026-03-01T20:53:47.101280",
-          "end": null
-        }
-      ]
-    },
-    "2026-03-02": {
-      "mouse_clicks": {
-        "left": 662,
-        "right": 61,
-        "middle": 0
-      },
-      "keyboard_presses": 767,
-      "mouse_movement_pixels": 895002.5906951029,
-      "sessions": [
-        {
-          "start": "2026-03-02T15:25:46.090290",
-          "end": null
-        }
-      ]
-    },
-    "2026-03-03": {
-      "mouse_clicks": {
-        "left": 245,
-        "right": 12,
-        "middle": 13
-      },
-      "keyboard_presses": 219,
-      "mouse_movement_pixels": 426001.5538710891,
-      "sessions": [
-        {
-          "start": "2026-03-03T17:18:10.041567",
-          "end": null
-        }
-      ]
-    },
-    "2026-03-04": {
-      "mouse_clicks": {
-        "left": 541,
-        "right": 28,
-        "middle": 18
-      },
-      "keyboard_presses": 563,
-      "mouse_movement_pixels": 493057.216349634,
-      "sessions": [
-        {
-          "start": "2026-03-04T09:06:36.138800",
-          "end": null
-        },
-        {
-          "start": "2026-03-04T23:30:28.023851",
-          "end": null
-        }
-      ]
-    },
-    "2026-03-06": {
-      "mouse_clicks": {
-        "left": 135,
-        "right": 12,
-        "middle": 2
-      },
-      "keyboard_presses": 279,
-      "mouse_movement_pixels": 181839.49652318616,
-      "sessions": [
-        {
-          "start": "2026-03-06T07:08:22.682618",
-          "end": null
-        },
-        {
-          "start": "2026-03-06T22:07:19.880439",
-          "end": null
-        },
-        {
-          "start": "2026-03-06T22:16:12.496116",
-          "end": null
-        }
-      ]
-    },
-    "2026-03-07": {
-      "mouse_clicks": {
-        "left": 221,
-        "right": 8,
-        "middle": 3
-      },
-      "keyboard_presses": 278,
-      "mouse_movement_pixels": 372607.22680665914,
-      "sessions": [
-        {
-          "start": "2026-03-07T03:08:58.641053",
-          "end": null
-        },
-        {
-          "start": "2026-03-07T17:06:25.163233",
-          "end": null
-        }
-      ]
-    },
-    "2026-03-08": {
-      "mouse_clicks": {
-        "left": 105,
-        "right": 2,
-        "middle": 3
-      },
-      "keyboard_presses": 101,
-      "mouse_movement_pixels": 186218.02761968801,
-      "sessions": [
-        {
-          "start": "2026-03-08T16:41:43.376609",
-          "end": null
-        }
-      ]
-    },
-    "2026-03-09": {
+    "2026-09-04": {
       "mouse_clicks": {
         "left": 177,
         "right": 2,
+        "middle": 4
+      },
+      "keyboard_presses": 1024,
+      "mouse_movement_pixels": 303000.9778777521,
+      "sessions": [
+        {
+          "start": "2026-09-04T17:42:31.807376",
+          "end": null
+        }
+      ]
+    },
+    "2026-09-05": {
+      "mouse_clicks": {
+        "left": 471,
+        "right": 3,
         "middle": 7
       },
-      "keyboard_presses": 238,
-      "mouse_movement_pixels": 207002.1400058874,
+      "keyboard_presses": 2398,
+      "mouse_movement_pixels": 802705.2038525385,
       "sessions": [
         {
-          "start": "2026-03-09T19:04:15.590743",
+          "start": "2026-09-05T11:17:18.892124",
           "end": null
         }
       ]
     },
-    "2026-03-10": {
+    "2026-09-06": {
       "mouse_clicks": {
-        "left": 17,
-        "right": 0,
-        "middle": 0
+        "left": 403,
+        "right": 11,
+        "middle": 21
       },
-      "keyboard_presses": 2,
-      "mouse_movement_pixels": 46511.34165263755,
+      "keyboard_presses": 611,
+      "mouse_movement_pixels": 830103.2242340441,
       "sessions": [
         {
-          "start": "2026-03-10T21:44:23.294667",
+          "start": "2026-09-06T15:44:03.542431",
           "end": null
         }
       ]
     },
-    "2026-03-11": {
+    "2026-09-07": {
       "mouse_clicks": {
-        "left": 404,
-        "right": 7,
+        "left": 86,
+        "right": 0,
+        "middle": 2
+      },
+      "keyboard_presses": 654,
+      "mouse_movement_pixels": 194994.48848190735,
+      "sessions": [
+        {
+          "start": "2026-09-07T14:38:23.550339",
+          "end": null
+        }
+      ]
+    },
+    "2026-09-08": {
+      "mouse_clicks": {
+        "left": 289,
+        "right": 12,
         "middle": 14
       },
-      "keyboard_presses": 1014,
-      "mouse_movement_pixels": 500055.9323680837,
+      "keyboard_presses": 577,
+      "mouse_movement_pixels": 462424.52755006775,
       "sessions": [
         {
-          "start": "2026-03-11T01:44:42.448491",
+          "start": "2026-09-08T07:36:11.884431",
+          "end": null
+        }
+      ]
+    },
+    "2026-09-09": {
+      "mouse_clicks": {
+        "left": 65,
+        "right": 0,
+        "middle": 12
+      },
+      "keyboard_presses": 564,
+      "mouse_movement_pixels": 182314.7732604294,
+      "sessions": [
+        {
+          "start": "2026-09-09T11:55:04.644553",
+          "end": null
+        }
+      ]
+    },
+    "2026-09-10": {
+      "mouse_clicks": {
+        "left": 474,
+        "right": 2,
+        "middle": 12
+      },
+      "keyboard_presses": 318,
+      "mouse_movement_pixels": 811993.2027326361,
+      "sessions": [
+        {
+          "start": "2026-09-10T05:01:50.466926",
+          "end": null
+        }
+      ]
+    },
+    "2026-09-11": {
+      "mouse_clicks": {
+        "left": 392,
+        "right": 3,
+        "middle": 23
+      },
+      "keyboard_presses": 1295,
+      "mouse_movement_pixels": 567000.8922640891,
+      "sessions": [
+        {
+          "start": "2026-09-11T02:20:29.981035",
           "end": null
         },
         {
-          "start": "2026-03-11T14:40:34.163082",
+          "start": "2026-09-11T17:48:46.207850",
+          "end": null
+        }
+      ]
+    },
+    "2026-09-12": {
+      "mouse_clicks": {
+        "left": 911,
+        "right": 16,
+        "middle": 3
+      },
+      "keyboard_presses": 39173,
+      "mouse_movement_pixels": 2818282.2618237454,
+      "sessions": [
+        {
+          "start": "2026-09-12T10:15:28.445275",
+          "end": null
+        }
+      ]
+    },
+    "2026-09-13": {
+      "mouse_clicks": {
+        "left": 488,
+        "right": 6,
+        "middle": 6
+      },
+      "keyboard_presses": 852,
+      "mouse_movement_pixels": 838516.6195365542,
+      "sessions": [
+        {
+          "start": "2026-09-13T04:28:47.033138",
+          "end": null
+        }
+      ]
+    },
+    "2026-09-14": {
+      "mouse_clicks": {
+        "left": 207,
+        "right": 2,
+        "middle": 1
+      },
+      "keyboard_presses": 305,
+      "mouse_movement_pixels": 282277.9525833819,
+      "sessions": [
+        {
+          "start": "2026-09-14T11:12:02.665558",
+          "end": null
+        }
+      ]
+    },
+    "2026-09-15": {
+      "mouse_clicks": {
+        "left": 55,
+        "right": 0,
+        "middle": 11
+      },
+      "keyboard_presses": 388,
+      "mouse_movement_pixels": 134328.35454113048,
+      "sessions": [
+        {
+          "start": "2026-09-15T16:50:37.885932",
+          "end": null
+        }
+      ]
+    },
+    "2026-09-16": {
+      "mouse_clicks": {
+        "left": 471,
+        "right": 3,
+        "middle": 16
+      },
+      "keyboard_presses": 1307,
+      "mouse_movement_pixels": 814005.350435392,
+      "sessions": [
+        {
+          "start": "2026-09-16T11:28:48.066716",
+          "end": null
+        }
+      ]
+    },
+    "2026-09-17": {
+      "mouse_clicks": {
+        "left": 195,
+        "right": 2,
+        "middle": 4
+      },
+      "keyboard_presses": 7345,
+      "mouse_movement_pixels": 653855.2385282638,
+      "sessions": [
+        {
+          "start": "2026-09-17T12:14:35.211615",
+          "end": null
+        }
+      ]
+    },
+    "2026-09-18": {
+      "mouse_clicks": {
+        "left": 483,
+        "right": 4,
+        "middle": 1
+      },
+      "keyboard_presses": 14096,
+      "mouse_movement_pixels": 1285982.3219933675,
+      "sessions": [
+        {
+          "start": "2026-09-18T12:07:56.517731",
+          "end": null
+        },
+        {
+          "start": "2026-09-18T19:10:10.878496",
+          "end": null
+        }
+      ]
+    },
+    "2026-09-19": {
+      "mouse_clicks": {
+        "left": 425,
+        "right": 4,
+        "middle": 21
+      },
+      "keyboard_presses": 813,
+      "mouse_movement_pixels": 490890.8998878894,
+      "sessions": [
+        {
+          "start": "2026-09-19T10:56:53.452523",
+          "end": null
+        }
+      ]
+    },
+    "2026-09-20": {
+      "mouse_clicks": {
+        "left": 277,
+        "right": 0,
+        "middle": 13
+      },
+      "keyboard_presses": 902,
+      "mouse_movement_pixels": 466001.0825998625,
+      "sessions": [
+        {
+          "start": "2026-09-20T07:02:25.575146",
+          "end": null
+        }
+      ]
+    },
+    "2026-09-21": {
+      "mouse_clicks": {
+        "left": 477,
+        "right": 11,
+        "middle": 9
+      },
+      "keyboard_presses": 14527,
+      "mouse_movement_pixels": 1222385.7444507263,
+      "sessions": [
+        {
+          "start": "2026-09-21T12:58:29.302749",
+          "end": null
+        }
+      ]
+    },
+    "2026-09-22": {
+      "mouse_clicks": {
+        "left": 567,
+        "right": 8,
+        "middle": 13
+      },
+      "keyboard_presses": 16182,
+      "mouse_movement_pixels": 1567719.446829916,
+      "sessions": [
+        {
+          "start": "2026-09-22T15:04:53.487761",
+          "end": null
+        }
+      ]
+    },
+    "2026-09-23": {
+      "mouse_clicks": {
+        "left": 441,
+        "right": 0,
+        "middle": 8
+      },
+      "keyboard_presses": 817,
+      "mouse_movement_pixels": 619000.495789297,
+      "sessions": [
+        {
+          "start": "2026-09-23T12:44:56.724837",
+          "end": null
+        }
+      ]
+    },
+    "2026-09-24": {
+      "mouse_clicks": {
+        "left": 210,
+        "right": 3,
+        "middle": 8
+      },
+      "keyboard_presses": 514,
+      "mouse_movement_pixels": 284081.63077706104,
+      "sessions": [
+        {
+          "start": "2026-09-24T20:28:32.054609",
+          "end": null
+        }
+      ]
+    },
+    "2026-09-25": {
+      "mouse_clicks": {
+        "left": 1427,
+        "right": 210,
+        "middle": 8
+      },
+      "keyboard_presses": 17191,
+      "mouse_movement_pixels": 5283882.195989929,
+      "sessions": [
+        {
+          "start": "2026-09-25T13:00:50.917773",
+          "end": null
+        }
+      ]
+    },
+    "2026-09-26": {
+      "mouse_clicks": {
+        "left": 121,
+        "right": 0,
+        "middle": 5
+      },
+      "keyboard_presses": 194,
+      "mouse_movement_pixels": 185001.74147695792,
+      "sessions": [
+        {
+          "start": "2026-09-26T14:22:17.621153",
+          "end": null
+        }
+      ]
+    },
+    "2026-09-27": {
+      "mouse_clicks": {
+        "left": 76,
+        "right": 5,
+        "middle": 1
+      },
+      "keyboard_presses": 382,
+      "mouse_movement_pixels": 130387.53048854912,
+      "sessions": [
+        {
+          "start": "2026-09-27T07:32:10.800903",
+          "end": null
+        }
+      ]
+    },
+    "2026-09-28": {
+      "mouse_clicks": {
+        "left": 140,
+        "right": 0,
+        "middle": 0
+      },
+      "keyboard_presses": 212,
+      "mouse_movement_pixels": 283380.14892027044,
+      "sessions": [
+        {
+          "start": "2026-09-28T16:41:58.638368",
+          "end": null
+        }
+      ]
+    },
+    "2026-09-29": {
+      "mouse_clicks": {
+        "left": 434,
+        "right": 1,
+        "middle": 13
+      },
+      "keyboard_presses": 540,
+      "mouse_movement_pixels": 771209.5716554439,
+      "sessions": [
+        {
+          "start": "2026-09-29T07:44:06.831619",
+          "end": null
+        },
+        {
+          "start": "2026-09-29T18:24:51.843692",
+          "end": null
+        }
+      ]
+    },
+    "2026-09-30": {
+      "mouse_clicks": {
+        "left": 1492,
+        "right": 806,
+        "middle": 40
+      },
+      "keyboard_presses": 12693,
+      "mouse_movement_pixels": 2034777.4315715546,
+      "sessions": [
+        {
+          "start": "2026-09-30T11:07:18.850205",
+          "end": null
+        }
+      ]
+    },
+    "2026-10-01": {
+      "mouse_clicks": {
+        "left": 1200,
+        "right": 17,
+        "middle": 34
+      },
+      "keyboard_presses": 1119,
+      "mouse_movement_pixels": 1231896.3703745808,
+      "sessions": [
+        {
+          "start": "2026-10-01T11:25:49.008152",
+          "end": null
+        }
+      ]
+    },
+    "2026-10-02": {
+      "mouse_clicks": {
+        "left": 2028,
+        "right": 576,
+        "middle": 17
+      },
+      "keyboard_presses": 20902,
+      "mouse_movement_pixels": 6186182.515637506,
+      "sessions": [
+        {
+          "start": "2026-10-02T15:19:26.795067",
+          "end": null
+        }
+      ]
+    },
+    "2026-10-03": {
+      "mouse_clicks": {
+        "left": 77,
+        "right": 0,
+        "middle": 2
+      },
+      "keyboard_presses": 42,
+      "mouse_movement_pixels": 140132.0741871474,
+      "sessions": [
+        {
+          "start": "2026-10-03T12:01:25.937592",
+          "end": null
+        }
+      ]
+    },
+    "2026-10-04": {
+      "mouse_clicks": {
+        "left": 275,
+        "right": 2,
+        "middle": 9
+      },
+      "keyboard_presses": 97,
+      "mouse_movement_pixels": 444700.1126915485,
+      "sessions": [
+        {
+          "start": "2026-10-04T16:46:48.017398",
+          "end": null
+        }
+      ]
+    },
+    "2026-10-06": {
+      "mouse_clicks": {
+        "left": 272,
+        "right": 7,
+        "middle": 7
+      },
+      "keyboard_presses": 197,
+      "mouse_movement_pixels": 433148.0198551983,
+      "sessions": [
+        {
+          "start": "2026-10-06T14:55:13.122857",
+          "end": null
+        }
+      ]
+    },
+    "2026-10-07": {
+      "mouse_clicks": {
+        "left": 139,
+        "right": 0,
+        "middle": 5
+      },
+      "keyboard_presses": 46,
+      "mouse_movement_pixels": 271000.9246774237,
+      "sessions": [
+        {
+          "start": "2026-10-07T14:12:07.398596",
+          "end": null
+        }
+      ]
+    },
+    "2026-10-08": {
+      "mouse_clicks": {
+        "left": 45,
+        "right": 2,
+        "middle": 1
+      },
+      "keyboard_presses": 64,
+      "mouse_movement_pixels": 64270.073212138326,
+      "sessions": [
+        {
+          "start": "2026-10-08T09:15:30.793793",
+          "end": null
+        }
+      ]
+    },
+    "2026-10-09": {
+      "mouse_clicks": {
+        "left": 3037,
+        "right": 867,
+        "middle": 54
+      },
+      "keyboard_presses": 21598,
+      "mouse_movement_pixels": 7087525.33279982,
+      "sessions": [
+        {
+          "start": "2026-10-09T13:04:14.656564",
+          "end": null
+        }
+      ]
+    },
+    "2026-10-10": {
+      "mouse_clicks": {
+        "left": 1931,
+        "right": 675,
+        "middle": 32
+      },
+      "keyboard_presses": 13628,
+      "mouse_movement_pixels": 4560000.130816763,
+      "sessions": [
+        {
+          "start": "2026-10-10T13:32:42.452585",
+          "end": null
+        }
+      ]
+    },
+    "2026-10-11": {
+      "mouse_clicks": {
+        "left": 90,
+        "right": 3,
+        "middle": 0
+      },
+      "keyboard_presses": 44,
+      "mouse_movement_pixels": 92942.64688787799,
+      "sessions": [
+        {
+          "start": "2026-10-11T15:15:12.949649",
+          "end": null
+        }
+      ]
+    },
+    "2026-10-12": {
+      "mouse_clicks": {
+        "left": 69,
+        "right": 0,
+        "middle": 6
+      },
+      "keyboard_presses": 83,
+      "mouse_movement_pixels": 108891.45110163206,
+      "sessions": [
+        {
+          "start": "2026-10-12T12:37:52.086206",
+          "end": null
+        }
+      ]
+    },
+    "2026-10-13": {
+      "mouse_clicks": {
+        "left": 118,
+        "right": 0,
+        "middle": 0
+      },
+      "keyboard_presses": 10,
+      "mouse_movement_pixels": 44004.704140549446,
+      "sessions": [
+        {
+          "start": "2026-10-13T20:47:27.776960",
+          "end": null
+        }
+      ]
+    },
+    "2026-10-14": {
+      "mouse_clicks": {
+        "left": 190,
+        "right": 3,
+        "middle": 5
+      },
+      "keyboard_presses": 793,
+      "mouse_movement_pixels": 234001.15426037912,
+      "sessions": [
+        {
+          "start": "2026-10-14T15:08:45.152504",
+          "end": null
+        }
+      ]
+    },
+    "2026-10-15": {
+      "mouse_clicks": {
+        "left": 501,
+        "right": 115,
+        "middle": 5
+      },
+      "keyboard_presses": 12666,
+      "mouse_movement_pixels": 964001.1017671402,
+      "sessions": [
+        {
+          "start": "2026-10-15T14:35:19.272456",
+          "end": null
+        }
+      ]
+    },
+    "2026-10-16": {
+      "mouse_clicks": {
+        "left": 1758,
+        "right": 163,
+        "middle": 5
+      },
+      "keyboard_presses": 30582,
+      "mouse_movement_pixels": 5187002.16077719,
+      "sessions": [
+        {
+          "start": "2026-10-16T14:32:45.503990",
+          "end": null
+        }
+      ]
+    },
+    "2026-10-18": {
+      "mouse_clicks": {
+        "left": 591,
+        "right": 27,
+        "middle": 0
+      },
+      "keyboard_presses": 1136,
+      "mouse_movement_pixels": 645520.7004931297,
+      "sessions": [
+        {
+          "start": "2026-10-18T14:10:01.768827",
+          "end": null
+        }
+      ]
+    },
+    "2026-10-19": {
+      "mouse_clicks": {
+        "left": 115,
+        "right": 0,
+        "middle": 1
+      },
+      "keyboard_presses": 64,
+      "mouse_movement_pixels": 115061.7368915194,
+      "sessions": [
+        {
+          "start": "2026-10-19T22:04:45.527431",
+          "end": null
+        }
+      ]
+    },
+    "2026-10-20": {
+      "mouse_clicks": {
+        "left": 364,
+        "right": 9,
+        "middle": 19
+      },
+      "keyboard_presses": 326,
+      "mouse_movement_pixels": 410443.182195146,
+      "sessions": [
+        {
+          "start": "2026-10-20T21:15:14.844025",
+          "end": null
+        }
+      ]
+    },
+    "2026-10-22": {
+      "mouse_clicks": {
+        "left": 141,
+        "right": 6,
+        "middle": 0
+      },
+      "keyboard_presses": 79,
+      "mouse_movement_pixels": 156000.7863233725,
+      "sessions": [
+        {
+          "start": "2026-10-22T23:33:12.471098",
+          "end": null
+        }
+      ]
+    },
+    "2026-10-23": {
+      "mouse_clicks": {
+        "left": 3643,
+        "right": 769,
+        "middle": 5
+      },
+      "keyboard_presses": 68909,
+      "mouse_movement_pixels": 5989000.481091309,
+      "sessions": [
+        {
+          "start": "2026-10-23T12:41:56.851343",
+          "end": null
+        }
+      ]
+    },
+    "2026-10-24": {
+      "mouse_clicks": {
+        "left": 292,
+        "right": 0,
+        "middle": 0
+      },
+      "keyboard_presses": 1914,
+      "mouse_movement_pixels": 360001.2174767393,
+      "sessions": [
+        {
+          "start": "2026-10-24T09:15:49.817488",
+          "end": null
+        }
+      ]
+    },
+    "2026-10-25": {
+      "mouse_clicks": {
+        "left": 903,
+        "right": 67,
+        "middle": 23
+      },
+      "keyboard_presses": 2732,
+      "mouse_movement_pixels": 1041487.9269544403,
+      "sessions": [
+        {
+          "start": "2026-10-25T04:03:52.692071",
+          "end": null
+        }
+      ]
+    },
+    "2026-10-26": {
+      "mouse_clicks": {
+        "left": 323,
+        "right": 0,
+        "middle": 3
+      },
+      "keyboard_presses": 1994,
+      "mouse_movement_pixels": 384474.1307442327,
+      "sessions": [
+        {
+          "start": "2026-10-26T04:18:54.032602",
+          "end": null
+        }
+      ]
+    },
+    "2026-10-27": {
+      "mouse_clicks": {
+        "left": 332,
+        "right": 2,
+        "middle": 8
+      },
+      "keyboard_presses": 586,
+      "mouse_movement_pixels": 414015.8670500234,
+      "sessions": [
+        {
+          "start": "2026-10-27T05:28:37.771047",
+          "end": null
+        }
+      ]
+    },
+    "2026-10-29": {
+      "mouse_clicks": {
+        "left": 708,
+        "right": 261,
+        "middle": 5
+      },
+      "keyboard_presses": 14717,
+      "mouse_movement_pixels": 1119001.1286802809,
+      "sessions": [
+        {
+          "start": "2026-10-29T03:00:12.716616",
+          "end": null
+        },
+        {
+          "start": "2026-10-29T21:29:51.288969",
+          "end": null
+        }
+      ]
+    },
+    "2026-10-30": {
+      "mouse_clicks": {
+        "left": 185,
+        "right": 1,
+        "middle": 9
+      },
+      "keyboard_presses": 466,
+      "mouse_movement_pixels": 238961.37203575496,
+      "sessions": [
+        {
+          "start": "2026-10-30T12:39:50.739389",
+          "end": null
+        }
+      ]
+    },
+    "2026-10-31": {
+      "mouse_clicks": {
+        "left": 356,
+        "right": 10,
+        "middle": 27
+      },
+      "keyboard_presses": 1561,
+      "mouse_movement_pixels": 724680.814140769,
+      "sessions": [
+        {
+          "start": "2026-10-31T09:18:05.366962",
+          "end": null
+        }
+      ]
+    },
+    "2026-11-01": {
+      "mouse_clicks": {
+        "left": 284,
+        "right": 2,
+        "middle": 6
+      },
+      "keyboard_presses": 420,
+      "mouse_movement_pixels": 522044.0878740984,
+      "sessions": [
+        {
+          "start": "2026-11-01T06:51:19.799360",
+          "end": null
+        },
+        {
+          "start": "2026-11-01T20:58:33.219646",
+          "end": null
+        }
+      ]
+    },
+    "2026-11-02": {
+      "mouse_clicks": {
+        "left": 361,
+        "right": 1,
+        "middle": 19
+      },
+      "keyboard_presses": 523,
+      "mouse_movement_pixels": 507085.62819813873,
+      "sessions": [
+        {
+          "start": "2026-11-02T10:49:39.233824",
+          "end": null
+        }
+      ]
+    },
+    "2026-11-03": {
+      "mouse_clicks": {
+        "left": 76,
+        "right": 0,
+        "middle": 0
+      },
+      "keyboard_presses": 55,
+      "mouse_movement_pixels": 111057.71540686404,
+      "sessions": [
+        {
+          "start": "2026-11-03T16:32:15.017687",
+          "end": null
+        }
+      ]
+    },
+    "2026-11-04": {
+      "mouse_clicks": {
+        "left": 142,
+        "right": 0,
+        "middle": 0
+      },
+      "keyboard_presses": 856,
+      "mouse_movement_pixels": 188547.29422233728,
+      "sessions": [
+        {
+          "start": "2026-11-04T10:52:05.407344",
+          "end": null
+        }
+      ]
+    },
+    "2026-11-05": {
+      "mouse_clicks": {
+        "left": 249,
+        "right": 1,
+        "middle": 0
+      },
+      "keyboard_presses": 1318,
+      "mouse_movement_pixels": 335000.7653396373,
+      "sessions": [
+        {
+          "start": "2026-11-05T12:10:52.826096",
+          "end": null
+        }
+      ]
+    },
+    "2026-11-06": {
+      "mouse_clicks": {
+        "left": 781,
+        "right": 1,
+        "middle": 7
+      },
+      "keyboard_presses": 3304,
+      "mouse_movement_pixels": 469757.723073761,
+      "sessions": [
+        {
+          "start": "2026-11-06T12:58:25.330877",
+          "end": null
+        }
+      ]
+    },
+    "2026-11-07": {
+      "mouse_clicks": {
+        "left": 258,
+        "right": 0,
+        "middle": 0
+      },
+      "keyboard_presses": 1305,
+      "mouse_movement_pixels": 253427.11758334338,
+      "sessions": [
+        {
+          "start": "2026-11-07T12:36:01.845660",
+          "end": null
+        }
+      ]
+    },
+    "2026-11-08": {
+      "mouse_clicks": {
+        "left": 832,
+        "right": 11,
+        "middle": 38
+      },
+      "keyboard_presses": 3660,
+      "mouse_movement_pixels": 1081005.4291182705,
+      "sessions": [
+        {
+          "start": "2026-11-08T13:07:00.469104",
+          "end": null
+        },
+        {
+          "start": "2026-11-08T15:47:28.886398",
+          "end": null
+        }
+      ]
+    },
+    "2026-11-09": {
+      "mouse_clicks": {
+        "left": 567,
+        "right": 4,
+        "middle": 34
+      },
+      "keyboard_presses": 625,
+      "mouse_movement_pixels": 738825.2191246515,
+      "sessions": [
+        {
+          "start": "2026-11-09T13:16:56.343964",
+          "end": null
+        }
+      ]
+    },
+    "2026-11-10": {
+      "mouse_clicks": {
+        "left": 155,
+        "right": 2,
+        "middle": 1
+      },
+      "keyboard_presses": 968,
+      "mouse_movement_pixels": 180884.95734252,
+      "sessions": [
+        {
+          "start": "2026-11-10T22:08:08.531925",
+          "end": null
+        }
+      ]
+    },
+    "2026-11-11": {
+      "mouse_clicks": {
+        "left": 108,
+        "right": 2,
+        "middle": 3
+      },
+      "keyboard_presses": 1108,
+      "mouse_movement_pixels": 144643.20156475884,
+      "sessions": [
+        {
+          "start": "2026-11-11T19:50:04.881483",
+          "end": null
+        }
+      ]
+    },
+    "2026-11-12": {
+      "mouse_clicks": {
+        "left": 148,
+        "right": 0,
+        "middle": 2
+      },
+      "keyboard_presses": 629,
+      "mouse_movement_pixels": 217113.68255405873,
+      "sessions": [
+        {
+          "start": "2026-11-12T15:22:50.069679",
+          "end": null
+        }
+      ]
+    },
+    "2026-11-13": {
+      "mouse_clicks": {
+        "left": 795,
+        "right": 21,
+        "middle": 6
+      },
+      "keyboard_presses": 4679,
+      "mouse_movement_pixels": 886134.9540666032,
+      "sessions": [
+        {
+          "start": "2026-11-13T13:23:07.923737",
+          "end": null
+        }
+      ]
+    },
+    "2026-11-14": {
+      "mouse_clicks": {
+        "left": 134,
+        "right": 1,
+        "middle": 1
+      },
+      "keyboard_presses": 1551,
+      "mouse_movement_pixels": 212806.3813718773,
+      "sessions": [
+        {
+          "start": "2026-11-14T15:32:16.566116",
+          "end": null
+        }
+      ]
+    },
+    "2026-11-15": {
+      "mouse_clicks": {
+        "left": 329,
+        "right": 0,
+        "middle": 21
+      },
+      "keyboard_presses": 555,
+      "mouse_movement_pixels": 328001.5977252637,
+      "sessions": [
+        {
+          "start": "2026-11-15T16:59:53.164989",
+          "end": null
+        }
+      ]
+    },
+    "2026-11-16": {
+      "mouse_clicks": {
+        "left": 41,
+        "right": 0,
+        "middle": 0
+      },
+      "keyboard_presses": 25,
+      "mouse_movement_pixels": 68000.44035766924,
+      "sessions": [
+        {
+          "start": "2026-11-16T11:36:20.759448",
+          "end": null
+        }
+      ]
+    },
+    "2026-11-19": {
+      "mouse_clicks": {
+        "left": 166,
+        "right": 0,
+        "middle": 0
+      },
+      "keyboard_presses": 829,
+      "mouse_movement_pixels": 165239.40411457937,
+      "sessions": [
+        {
+          "start": "2026-11-19T13:53:12.000785",
+          "end": null
+        }
+      ]
+    },
+    "2026-11-27": {
+      "mouse_clicks": {
+        "left": 0,
+        "right": 0,
+        "middle": 0
+      },
+      "keyboard_presses": 0,
+      "mouse_movement_pixels": 0,
+      "sessions": [
+        {
+          "start": "2026-11-27T19:41:40.629413",
+          "end": null
+        }
+      ]
+    },
+    "2026-11-28": {
+      "mouse_clicks": {
+        "left": 0,
+        "right": 0,
+        "middle": 0
+      },
+      "keyboard_presses": 0,
+      "mouse_movement_pixels": 0,
+      "sessions": [
+        {
+          "start": "2026-11-28T18:20:12.809085",
+          "end": null
+        }
+      ]
+    },
+    "2026-11-29": {
+      "mouse_clicks": {
+        "left": 706,
+        "right": 18,
+        "middle": 7
+      },
+      "keyboard_presses": 981,
+      "mouse_movement_pixels": 710151.5373848849,
+      "sessions": [
+        {
+          "start": "2026-11-29T15:53:39.298377",
+          "end": null
+        }
+      ]
+    },
+    "2026-11-30": {
+      "mouse_clicks": {
+        "left": 418,
+        "right": 5,
+        "middle": 27
+      },
+      "keyboard_presses": 449,
+      "mouse_movement_pixels": 524717.592269995,
+      "sessions": [
+        {
+          "start": "2026-11-30T14:14:22.790756",
+          "end": null
+        }
+      ]
+    },
+    "2026-12-01": {
+      "mouse_clicks": {
+        "left": 1134,
+        "right": 14,
+        "middle": 42
+      },
+      "keyboard_presses": 3362,
+      "mouse_movement_pixels": 1837000.5445320583,
+      "sessions": [
+        {
+          "start": "2026-12-01T16:30:44.323237",
+          "end": null
+        },
+        {
+          "start": "2026-12-01T23:25:16.426576",
+          "end": null
+        }
+      ]
+    },
+    "2026-12-02": {
+      "mouse_clicks": {
+        "left": 244,
+        "right": 0,
+        "middle": 10
+      },
+      "keyboard_presses": 1089,
+      "mouse_movement_pixels": 383187.80794027785,
+      "sessions": [
+        {
+          "start": "2026-12-02T15:51:08.936735",
+          "end": null
+        }
+      ]
+    },
+    "2026-12-03": {
+      "mouse_clicks": {
+        "left": 47,
+        "right": 0,
+        "middle": 2
+      },
+      "keyboard_presses": 14,
+      "mouse_movement_pixels": 79316.62027066831,
+      "sessions": [
+        {
+          "start": "2026-12-03T21:21:08.585432",
+          "end": null
+        }
+      ]
+    },
+    "2026-12-04": {
+      "mouse_clicks": {
+        "left": 83,
+        "right": 0,
+        "middle": 6
+      },
+      "keyboard_presses": 74,
+      "mouse_movement_pixels": 166459.99831847005,
+      "sessions": [
+        {
+          "start": "2026-12-04T20:06:46.830753",
+          "end": null
+        }
+      ]
+    },
+    "2026-12-05": {
+      "mouse_clicks": {
+        "left": 167,
+        "right": 2,
+        "middle": 2
+      },
+      "keyboard_presses": 108,
+      "mouse_movement_pixels": 211002.0439620161,
+      "sessions": [
+        {
+          "start": "2026-12-05T17:42:01.903124",
+          "end": null
+        }
+      ]
+    },
+    "2026-12-06": {
+      "mouse_clicks": {
+        "left": 41,
+        "right": 0,
+        "middle": 1
+      },
+      "keyboard_presses": 293,
+      "mouse_movement_pixels": 53655.00034959894,
+      "sessions": [
+        {
+          "start": "2026-12-06T21:28:23.120998",
+          "end": null
+        }
+      ]
+    },
+    "2026-12-07": {
+      "mouse_clicks": {
+        "left": 32,
+        "right": 0,
+        "middle": 0
+      },
+      "keyboard_presses": 55,
+      "mouse_movement_pixels": 54301.75906827261,
+      "sessions": [
+        {
+          "start": "2026-12-07T18:39:17.167988",
+          "end": null
+        }
+      ]
+    },
+    "2026-12-08": {
+      "mouse_clicks": {
+        "left": 995,
+        "right": 18,
+        "middle": 64
+      },
+      "keyboard_presses": 3636,
+      "mouse_movement_pixels": 1501458.777838495,
+      "sessions": [
+        {
+          "start": "2026-12-08T08:11:12.065235",
+          "end": null
+        }
+      ]
+    },
+    "2026-12-10": {
+      "mouse_clicks": {
+        "left": 323,
+        "right": 26,
+        "middle": 18
+      },
+      "keyboard_presses": 13018,
+      "mouse_movement_pixels": 469154.4457186852,
+      "sessions": [
+        {
+          "start": "2026-12-10T13:03:28.451505",
+          "end": null
+        }
+      ]
+    },
+    "2026-12-11": {
+      "mouse_clicks": {
+        "left": 41,
+        "right": 11,
+        "middle": 1
+      },
+      "keyboard_presses": 292,
+      "mouse_movement_pixels": 131761.1107900577,
+      "sessions": [
+        {
+          "start": "2026-12-11T07:50:42.557129",
+          "end": null
+        }
+      ]
+    },
+    "2026-12-12": {
+      "mouse_clicks": {
+        "left": 49,
+        "right": 0,
+        "middle": 1
+      },
+      "keyboard_presses": 246,
+      "mouse_movement_pixels": 87000.42121445552,
+      "sessions": [
+        {
+          "start": "2026-12-12T03:46:39.093773",
+          "end": null
+        }
+      ]
+    },
+    "2026-12-13": {
+      "mouse_clicks": {
+        "left": 401,
+        "right": 2,
+        "middle": 21
+      },
+      "keyboard_presses": 674,
+      "mouse_movement_pixels": 479000.8217677007,
+      "sessions": [
+        {
+          "start": "2026-12-13T03:48:55.275544",
+          "end": null
+        }
+      ]
+    },
+    "2026-12-14": {
+      "mouse_clicks": {
+        "left": 10,
+        "right": 0,
+        "middle": 2
+      },
+      "keyboard_presses": 14,
+      "mouse_movement_pixels": 16013.338702677125,
+      "sessions": [
+        {
+          "start": "2026-12-14T23:48:22.190169",
+          "end": null
+        }
+      ]
+    },
+    "2026-12-16": {
+      "mouse_clicks": {
+        "left": 438,
+        "right": 22,
+        "middle": 35
+      },
+      "keyboard_presses": 879,
+      "mouse_movement_pixels": 486204.75196183176,
+      "sessions": [
+        {
+          "start": "2026-12-16T08:08:17.146857",
+          "end": null
+        }
+      ]
+    },
+    "2026-12-17": {
+      "mouse_clicks": {
+        "left": 124,
+        "right": 3,
+        "middle": 10
+      },
+      "keyboard_presses": 456,
+      "mouse_movement_pixels": 226488.64474295813,
+      "sessions": [
+        {
+          "start": "2026-12-17T07:07:19.547698",
+          "end": null
+        }
+      ]
+    },
+    "2026-12-19": {
+      "mouse_clicks": {
+        "left": 1184,
+        "right": 5,
+        "middle": 87
+      },
+      "keyboard_presses": 28620,
+      "mouse_movement_pixels": 1671000.09121677,
+      "sessions": [
+        {
+          "start": "2026-12-19T12:06:33.050181",
+          "end": null
+        }
+      ]
+    },
+    "2026-12-20": {
+      "mouse_clicks": {
+        "left": 210,
+        "right": 0,
+        "middle": 0
+      },
+      "keyboard_presses": 262,
+      "mouse_movement_pixels": 201000.18963080636,
+      "sessions": [
+        {
+          "start": "2026-12-20T07:41:54.359675",
+          "end": null
+        }
+      ]
+    },
+    "2026-12-21": {
+      "mouse_clicks": {
+        "left": 100,
+        "right": 2,
+        "middle": 11
+      },
+      "keyboard_presses": 311,
+      "mouse_movement_pixels": 128005.82130936773,
+      "sessions": [
+        {
+          "start": "2026-12-21T11:03:24.688854",
+          "end": null
+        }
+      ]
+    },
+    "2026-12-23": {
+      "mouse_clicks": {
+        "left": 654,
+        "right": 46,
+        "middle": 37
+      },
+      "keyboard_presses": 492,
+      "mouse_movement_pixels": 646001.5779835833,
+      "sessions": [
+        {
+          "start": "2026-12-23T08:30:32.523011",
+          "end": null
+        }
+      ]
+    },
+    "2026-12-24": {
+      "mouse_clicks": {
+        "left": 553,
+        "right": 30,
+        "middle": 77
+      },
+      "keyboard_presses": 1386,
+      "mouse_movement_pixels": 796015.0395615359,
+      "sessions": [
+        {
+          "start": "2026-12-24T08:46:06.757776",
+          "end": null
+        }
+      ]
+    },
+    "2026-12-25": {
+      "mouse_clicks": {
+        "left": 369,
+        "right": 13,
+        "middle": 91
+      },
+      "keyboard_presses": 958,
+      "mouse_movement_pixels": 645000.3236318531,
+      "sessions": [
+        {
+          "start": "2026-12-25T13:58:02.443215",
+          "end": null
+        }
+      ]
+    },
+    "2026-12-26": {
+      "mouse_clicks": {
+        "left": 756,
+        "right": 7,
+        "middle": 43
+      },
+      "keyboard_presses": 979,
+      "mouse_movement_pixels": 1027142.5819769935,
+      "sessions": [
+        {
+          "start": "2026-12-26T13:03:46.126259",
           "end": null
         }
       ]
     }
   },
   "total_clicks": {
-    "left": 39112,
-    "right": 3719,
-    "middle": 843
+    "left": 150983,
+    "right": 21788,
+    "middle": 4072
   },
-  "total_keys": 305903,
-  "total_mouse_movement_pixels": 49876011.81911246,
+  "total_keys": 1210520,
+  "total_mouse_movement_pixels": 264673060.89812347,
   "total_sessions": 0
 }
