@@ -3344,12 +3344,12 @@
     },
     "2026-12-28": {
       "mouse_clicks": {
-        "left": 0,
-        "right": 0,
-        "middle": 0
+        "left": 469,
+        "right": 1,
+        "middle": 83
       },
-      "keyboard_presses": 0,
-      "mouse_movement_pixels": 0,
+      "keyboard_presses": 317,
+      "mouse_movement_pixels": 824103.4251172168,
       "sessions": [
         {
           "start": "2026-12-28T07:25:33.680604",
@@ -3359,11 +3359,11 @@
     }
   },
   "total_clicks": {
-    "left": 150983,
-    "right": 21788,
-    "middle": 4072
+    "left": 151452,
+    "right": 21789,
+    "middle": 4155
   },
-  "total_keys": 1210520,
-  "total_mouse_movement_pixels": 264673060.89812347,
+  "total_keys": 1210837,
+  "total_mouse_movement_pixels": 265497164.32369083,
   "total_sessions": 0
 }
