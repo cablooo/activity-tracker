@@ -3375,6 +3375,21 @@
           "end": null
         }
       ]
+    },
+    "2027-01-01": {
+      "mouse_clicks": {
+        "left": 0,
+        "right": 0,
+        "middle": 0
+      },
+      "keyboard_presses": 0,
+      "mouse_movement_pixels": 0,
+      "sessions": [
+        {
+          "start": "2027-01-01T05:41:11.424806",
+          "end": null
+        }
+      ]
     }
   },
   "total_clicks": {
